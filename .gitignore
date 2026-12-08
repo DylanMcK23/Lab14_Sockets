@@ -1,0 +1,10 @@
+# object and dependency files
+*.o
+*.d
+
+# executables
+Client
+Server
+
+# log file made when the server runs
+transactions.log
